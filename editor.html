@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>VisualOut Editor</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="editor-page">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="VisualOut home">
+        <span class="terminal-mark">&gt;_</span>
+        <span>
+          <strong>VisualOut</strong>
+          <small>Visual editor</small>
+        </span>
+      </a>
+
+      <nav aria-label="Editor navigation">
+        <a href="index.html#templates">Templates</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#how-it-works">Workflow</a>
+      </nav>
+
+      <a class="pill-button" href="index.html#templates">Back</a>
+    </header>
+
+    <main>
+      <section class="editor" id="editor">
+        <div class="editor-topbar">
+          <div>
+            <p class="section-label">&gt; visual_editor</p>
+            <h1 id="editorTitle">Edit your template visually.</h1>
+          </div>
+          <div class="editor-actions">
+            <a class="secondary-button" href="index.html#templates">Back to templates</a>
+            <button type="button" class="primary-button" id="downloadProject">Download ZIP</button>
+          </div>
+        </div>
+
+        <div class="editor-shell">
+          <aside class="editor-panel">
+            <div class="panel-card mapped-content-panel">
+              <p class="section-label">Mapped content</p>
+              <label>
+                Site name
+                <input id="editName" type="text" maxlength="40">
+              </label>
+              <label>
+                Headline
+                <textarea id="editHeadline" rows="3" maxlength="130"></textarea>
+              </label>
+              <label>
+                Description
+                <textarea id="editDescription" rows="4" maxlength="220"></textarea>
+              </label>
+              <label>
+                Button text
+                <input id="editButton" type="text" maxlength="28">
+              </label>
+            </div>
+
+            <div class="panel-card">
+              <p class="section-label">Style controls</p>
+              <label>
+                Accent color
+                <input id="editAccent" type="color">
+              </label>
+              <label class="idol-shell-field">
+                Grey color
+                <input id="editShell" type="color" value="#4b4851">
+              </label>
+              <div class="background-field">
+                <span>Background</span>
+                <select id="editBackground" hidden>
+                  <option value="midnight-grid">Midnight grid</option>
+                  <option value="warm-cream">Warm cream</option>
+                  <option value="linen-card">Linen card</option>
+                  <option value="solid-black">Solid black</option>
+                  <option value="deep-navy">Deep navy</option>
+                  <option value="charcoal">Charcoal</option>
+                  <option value="red-glow">Red glow gradient</option>
+                  <option value="blue-violet">Blue violet gradient</option>
+                  <option value="emerald-night">Emerald night gradient</option>
+                  <option value="sunset-code">Sunset code gradient</option>
+                  <option value="arctic-blue">Arctic blue</option>
+                  <option value="peach-sparkle">Peach sparkle</option>
+                  <option value="mint-depth">Mint depth</option>
+                  <option value="rose-dusk">Rose dusk</option>
+                  <option value="cosmic-night">Cosmic night</option>
+                  <option value="red-abyss">Red abyss</option>
+                </select>
+                <div class="background-picker" aria-label="Background presets">
+                  <button type="button" data-background-choice="warm-cream"><i class="bg-preview warm-cream"></i><span>Warm cream</span></button>
+                  <button type="button" data-background-choice="linen-card"><i class="bg-preview linen-card"></i><span>Linen card</span></button>
+                  <button type="button" data-background-choice="midnight-grid"><i class="bg-preview midnight-grid"></i><span>Midnight grid</span></button>
+                  <button type="button" data-background-choice="solid-black"><i class="bg-preview solid-black"></i><span>Solid black</span></button>
+                  <button type="button" data-background-choice="arctic-blue"><i class="bg-preview arctic-blue"></i><span>Arctic blue</span></button>
+                  <button type="button" data-background-choice="peach-sparkle"><i class="bg-preview peach-sparkle"></i><span>Peach sparkle</span></button>
+                  <button type="button" data-background-choice="mint-depth"><i class="bg-preview mint-depth"></i><span>Mint depth</span></button>
+                  <button type="button" data-background-choice="rose-dusk"><i class="bg-preview rose-dusk"></i><span>Rose dusk</span></button>
+                  <button type="button" data-background-choice="cosmic-night"><i class="bg-preview cosmic-night"></i><span>Cosmic night</span></button>
+                  <button type="button" data-background-choice="red-abyss"><i class="bg-preview red-abyss"></i><span>Red abyss</span></button>
+                </div>
+              </div>
+              <label class="toggle-row">
+                <span>Show projects</span>
+                <input id="editProjects" type="checkbox">
+              </label>
+              <label class="toggle-row">
+                <span>Show about</span>
+                <input id="editAbout" type="checkbox">
+              </label>
+              <label class="toggle-row">
+                <span>Show skills</span>
+                <input id="editSkills" type="checkbox">
+              </label>
+              <label class="toggle-row">
+                <span>Show achievements</span>
+                <input id="editAchievements" type="checkbox">
+              </label>
+              <label class="toggle-row">
+                <span>Show lens gallery</span>
+                <input id="editLens" type="checkbox">
+              </label>
+              <label class="toggle-row">
+                <span>Show extra activities</span>
+                <input id="editActivities" type="checkbox">
+              </label>
+              <label class="toggle-row">
+                <span>Show resume</span>
+                <input id="editResume" type="checkbox">
+              </label>
+              <label class="toggle-row">
+                <span>Show contact</span>
+                <input id="editContact" type="checkbox">
+              </label>
+            </div>
+
+            <div class="panel-card image-help">
+              <p class="section-label">Pictures</p>
+              <p>Click picture areas inside the preview to replace them with your own images.</p>
+              <button type="button" class="secondary-button" id="uploadProfile">Upload main photo</button>
+              <input id="imageUpload" type="file" accept="image/*" hidden>
+            </div>
+
+            <div class="panel-card image-help">
+              <p class="section-label">Resume</p>
+              <p id="resumeStatus">Add a PDF resume so visitors can download it from the portfolio.</p>
+              <button type="button" class="secondary-button" id="uploadResume">Upload resume PDF</button>
+              <input id="resumeUpload" type="file" accept=".pdf,application/pdf" hidden>
+            </div>
+          </aside>
+
+          <div class="editor-preview-wrap">
+            <div class="window-bar editor-window-bar">
+              <span class="dot red"></span>
+              <span class="dot green"></span>
+              <span class="dot gold"></span>
+              <p>portfolio.preview - editable</p>
+            </div>
+            <iframe id="editorPreview" title="Editable portfolio preview"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

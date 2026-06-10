@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin | VisualOut</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="dashboard-page">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="VisualOut home">
+        <span class="terminal-mark">&gt;_</span>
+        <span>
+          <strong>VisualOut</strong>
+          <small>Admin panel</small>
+        </span>
+      </a>
+      <nav aria-label="Admin navigation">
+        <a href="#users">Users</a>
+        <a href="#stats">Analytics</a>
+      </nav>
+      <a class="pill-button" href="dashboard.html">Dashboard</a>
+    </header>
+    <main class="dashboard-shell">
+      <section class="dashboard-hero">
+        <p class="section-label">&lt; Admin &gt;</p>
+        <h1>Platform control.</h1>
+      </section>
+      <section id="stats" class="dashboard-grid">
+        <article><strong>Users</strong><span id="adminUsers">0</span></article>
+        <article><strong>Templates</strong><span id="adminTemplates">0</span></article>
+        <article><strong>Published</strong><span id="adminPublished">0</span></article>
+      </section>
+      <section id="users" class="dashboard-list">
+        <div class="dashboard-list-head">
+          <h2>Registered users</h2>
+          <input id="adminSearch" class="admin-search" placeholder="Search users">
+        </div>
+        <div id="adminUserList" class="template-list-empty">Loading...</div>
+      </section>
+    </main>
+    <script type="module" src="admin.js"></script>
+  </body>
+</html>

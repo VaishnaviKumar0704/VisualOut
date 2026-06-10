@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login | VisualOut</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="auth-page">
+    <main class="auth-shell">
+      <a class="auth-brand" href="index.html">
+        <span class="terminal-mark">&gt;_</span>
+        <span>
+          <strong>VisualOut</strong>
+          <small>From zero to portfolio</small>
+        </span>
+      </a>
+
+      <section class="auth-card" aria-labelledby="authTitle">
+        <p class="section-label">&lt; Account &gt;</p>
+        <h1 id="authTitle">Log in or create your account.</h1>
+        <p class="auth-copy">Save drafts, manage templates, publish portfolios, and keep every project tied to your account.</p>
+
+        <div class="auth-tabs" role="tablist" aria-label="Authentication mode">
+          <button class="active" type="button" data-auth-tab="login">Login</button>
+          <button type="button" data-auth-tab="signup">Sign up</button>
+        </div>
+
+        <form class="auth-form active" id="loginForm">
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+          <button class="auth-submit" type="submit">Login</button>
+          <button class="auth-link-button" type="button" id="forgotPasswordButton">Forgot password?</button>
+        </form>
+
+        <form class="auth-form" id="signupForm">
+          <label>Full name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" required></label>
+          <button class="auth-submit" type="submit">Create account</button>
+        </form>
+
+        <a class="google-auth-button" href="#">Continue with Google</a>
+        <p class="auth-status" id="authStatus" role="status"></p>
+      </section>
+    </main>
+    <script type="module" src="auth.js"></script>
+  </body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Workspace | VisualOut</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="dashboard-page workspace-page">
+    <main class="workspace-shell">
+      <aside class="workspace-sidebar">
+        <section class="workspace-profile">
+          <div class="workspace-avatar" id="workspaceAvatar">V</div>
+          <div>
+            <p class="section-label">Workspace</p>
+            <h1 id="workspaceName">Your workspace</h1>
+            <p id="workspaceEmail">Loading...</p>
+          </div>
+        </section>
+
+        <p class="workspace-note">
+          Your account is connected. Choose a starter, keep drafts, and return to the editor anytime.
+        </p>
+
+        <nav class="workspace-menu" aria-label="Workspace menu">
+          <a href="#templates">Template <span>-&gt;</span></a>
+          <a href="#drafts">Drafts <span>-&gt;</span></a>
+          <a href="#account">Account <span>-&gt;</span></a>
+          <a href="index.html">Back to home <span>-&gt;</span></a>
+          <a href="editor.html?template=blank" target="_blank" rel="noopener">Open editor <span>-&gt;</span></a>
+          <button type="button" id="logoutButton">Sign out <span>-&gt;</span></button>
+        </nav>
+      </aside>
+
+      <section class="workspace-content">
+        <header class="workspace-heading" id="templates">
+          <div>
+            <p class="section-label">&gt; Template_selection</p>
+            <h2>Choose a starter and create a draft.</h2>
+            <p>
+              Pick a VisualOut starter, save it to your account, then customize it in the editor.
+            </p>
+          </div>
+          <span>4 free<br>templates</span>
+        </header>
+
+        <section class="workspace-template-grid" id="starterTemplates" aria-label="Starter templates"></section>
+
+        <section class="workspace-drafts" id="drafts">
+          <div class="workspace-drafts-head">
+            <div>
+              <p class="section-label">&gt; Saved_drafts</p>
+              <h2>Your drafts</h2>
+            </div>
+            <a href="editor.html?template=blank" target="_blank" rel="noopener">Blank editor</a>
+          </div>
+          <div id="templateList" class="template-list-empty">No drafts yet.</div>
+        </section>
+
+        <section class="workspace-account" id="account">
+          <p class="section-label">&gt; Account</p>
+          <h2>Account</h2>
+          <p id="accountMeta">Your profile and plan details will appear here.</p>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="dashboard.js"></script>
+  </body>
+</html>
