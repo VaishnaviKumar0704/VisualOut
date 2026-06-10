@@ -201,7 +201,7 @@ function cleanMojibake(value) {
 function renderTemplates() {
   if (!els.templateGrid) return;
   els.templateGrid.innerHTML = templates.filter((template) => !template.hidden).map((template) => `
-    <article class="template-card ${template.theme}">
+    <article class="template-card ${template.theme} ${template.cover ? "has-cover" : ""}">
       <div class="template-visual">
         <span class="tag">FREE</span>
         <div class="template-mock">${template.cover ? `<img class="template-cover-image" src="${escapeHtml(template.cover)}" alt="${escapeHtml(template.title)} preview">` : ""}</div>

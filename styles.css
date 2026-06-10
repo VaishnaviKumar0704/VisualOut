@@ -1618,18 +1618,18 @@ nav a {
   background: #050505;
 }
 
-.template-card.white .template-mock::before,
-.template-card.red .template-mock::before,
-.template-card.blue .template-mock::before,
-.template-card.ayush .template-mock::before,
-.template-card.black .template-mock::before {
+.template-card:not(.has-cover).white .template-mock::before,
+.template-card:not(.has-cover).red .template-mock::before,
+.template-card:not(.has-cover).blue .template-mock::before,
+.template-card:not(.has-cover).ayush .template-mock::before,
+.template-card:not(.has-cover).black .template-mock::before {
   content: "";
   position: absolute;
   inset: 16px;
   border-radius: 10px;
 }
 
-.template-card.ayush .template-mock::before {
+.template-card:not(.has-cover).ayush .template-mock::before {
   background:
     linear-gradient(#070707 0 0) 0 0 / 100% 26px no-repeat,
     linear-gradient(#ff3045 0 0) 16px 9px / 62px 8px no-repeat,
@@ -1644,7 +1644,7 @@ nav a {
     #050505;
 }
 
-.template-card.ayush .template-mock::after {
+.template-card:not(.has-cover).ayush .template-mock::after {
   content: "";
   position: absolute;
   inset: 16px;
@@ -1658,7 +1658,7 @@ nav a {
     radial-gradient(circle at 62% 95%, #ff3045 0 10px, transparent 11px);
 }
 
-.template-card.white .template-mock::before {
+.template-card:not(.has-cover).white .template-mock::before {
   background:
     linear-gradient(145deg, #ff7d5f, #ffad82) 12px 12px / 202px 104px no-repeat,
     radial-gradient(circle at 190px 82px, rgba(255, 238, 213, 0.86) 0 46px, transparent 47px),
@@ -1672,7 +1672,7 @@ nav a {
     #fffaf2;
 }
 
-.template-card.red .template-mock::before {
+.template-card:not(.has-cover).red .template-mock::before {
   background:
     linear-gradient(90deg, #8a672e 0 12%, transparent 12%) 0 0 / 100% 100% no-repeat,
     linear-gradient(145deg, #ffe08d, #ffad00) 46px 10px / 196px 120px no-repeat,
@@ -1687,7 +1687,7 @@ nav a {
     #4b4851;
 }
 
-.template-card.blue .template-mock::before {
+.template-card:not(.has-cover).blue .template-mock::before {
   background:
     linear-gradient(#3e86ff 0 0) 22px 18px / 92px 10px no-repeat,
     linear-gradient(#172038 0 0) 22px 52px / 220px 36px no-repeat,
@@ -1696,7 +1696,7 @@ nav a {
     linear-gradient(135deg, #e8f0ff, #f6f8ff);
 }
 
-.template-card.black .template-mock::before {
+.template-card:not(.has-cover).black .template-mock::before {
   background:
     linear-gradient(#55a68b 0 0) 22px 18px / 92px 10px no-repeat,
     linear-gradient(#5f927e 0 0) 42px 78px / 140px 12px no-repeat,
