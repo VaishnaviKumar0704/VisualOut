@@ -28,6 +28,7 @@
     theme: "ayush",
     label: "Developer portfolio",
     title: "NeonGrid",
+    cover: "assets/template-covers/neongrid.png",
     description: "A dark neon developer portfolio with custom cursor, hero image diamond, skills tabs, lens gallery, projects, code and chess stats, resume, and contact sections.",
     useCase: "Developer portfolio",
     name: "Aria Vega",
@@ -64,6 +65,7 @@
     theme: "white",
     label: "Polished profile sites",
     title: "Modern Dev",
+    cover: "assets/template-covers/modern-dev.png",
     description: "A rounded orange personal card with live local time, location, oversized type, and a rotating globe.",
     useCase: "Personal portfolio",
     name: "Mira Vale",
@@ -86,6 +88,7 @@
     theme: "red",
     label: "Dreamy creator brands",
     title: "Encore",
+    cover: "assets/template-covers/encore.png",
     description: "A warm music-inspired bento portfolio with sidebar icons, profile media, gallery, achievements, and a player card.",
     useCase: "Creator music profile",
     name: "Nova Lune",
@@ -117,6 +120,7 @@
     theme: "blue",
     label: "Clean SaaS portfolios",
     title: "Minecraft",
+    cover: "assets/template-covers/minecraft.png",
     description: "A crisp blue portfolio for product designers, founders, and teams who want a precise modern site.",
     useCase: "Clean SaaS portfolios",
     name: "Bluepoint Studio",
@@ -200,7 +204,7 @@ function renderTemplates() {
     <article class="template-card ${template.theme}">
       <div class="template-visual">
         <span class="tag">FREE</span>
-        <div class="template-mock"></div>
+        <div class="template-mock">${template.cover ? `<img class="template-cover-image" src="${escapeHtml(template.cover)}" alt="${escapeHtml(template.title)} preview">` : ""}</div>
       </div>
       <div class="template-card-content">
         <small>${escapeHtml(template.label)}</small>

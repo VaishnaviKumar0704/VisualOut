@@ -5,6 +5,7 @@ const starterTemplates = [
     slug: "black",
     label: "Developer portfolio",
     title: "NeonGrid",
+    cover: "assets/template-covers/neongrid.png",
     description: "A dark neon developer portfolio with skills, projects, achievements, resume, and contact sections.",
     themeClass: "black"
   },
@@ -12,6 +13,7 @@ const starterTemplates = [
     slug: "white",
     label: "Personal portfolio",
     title: "Modern Dev",
+    cover: "assets/template-covers/modern-dev.png",
     description: "A soft rounded personal card with live time, portfolio sections, projects, and Supabase-ready drafts.",
     themeClass: "white"
   },
@@ -19,6 +21,7 @@ const starterTemplates = [
     slug: "red",
     label: "Creator music profile",
     title: "Encore",
+    cover: "assets/template-covers/encore.png",
     description: "A warm bento creator profile with sidebar icons, media panels, moving gallery, and projects.",
     themeClass: "red"
   },
@@ -26,6 +29,7 @@ const starterTemplates = [
     slug: "blue",
     label: "Clean SaaS portfolios",
     title: "Minecraft",
+    cover: "assets/template-covers/minecraft.png",
     description: "A blocky portfolio starter is coming soon.",
     themeClass: "blue"
   }
@@ -43,7 +47,8 @@ function renderStarterTemplates() {
   grid.innerHTML = starterTemplates.map((template) => `
     <article class="workspace-template-card ${template.themeClass}">
       <button type="button" data-template="${template.slug}" aria-label="Use ${template.title}">
-        <div class="workspace-template-preview">
+        <div class="workspace-template-preview ${template.cover ? "has-cover" : ""}">
+          ${template.cover ? `<img class="workspace-template-cover-image" src="${template.cover}" alt="${template.title} preview">` : ""}
           <span></span><span></span><span></span>
           <b>Free</b>
           <i></i><i></i><i></i>
